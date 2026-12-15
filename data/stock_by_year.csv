@@ -1,0 +1,1817 @@
+year,boro,dim,category,units
+1991,0,era,Before 1901,182411
+1991,0,era,1901–1919,392498
+1991,0,era,1920–1929,719518
+1991,0,era,1930–1946,546280
+1991,0,era,1947–1959,474907
+1991,0,era,1960–1979,562579
+1991,0,era,1980–1999,102567
+1991,0,size,1 unit,365172
+1991,0,size,2 units,440000
+1991,0,size,3–5 units,304345
+1991,0,size,6–12 units,237932
+1991,0,size,13–99 units,1020734
+1991,0,size,100+ units,612579
+1991,0,total,All,2980762
+1991,0,type,"Owner, single-family",316941
+1991,0,type,"Owner, multifamily",472216
+1991,0,type,"Vacant, for sale",27857
+1991,0,type,Market-rate rental,511037
+1991,0,type,Rent stabilized,971076
+1991,0,type,Rent controlled,124411
+1991,0,type,Other regulated,210776
+1991,0,type,"Vacant, for rent",75370
+1991,0,type,"NYCHA, occupied",174254
+1991,0,type,"NYCHA, vacant",2473
+1991,0,type,"Vacant, off the market",94351
+1991,1,era,Before 1901,3420
+1991,1,era,1901–1919,55319
+1991,1,era,1920–1929,156763
+1991,1,era,1930–1946,60461
+1991,1,era,1947–1959,68405
+1991,1,era,1960–1979,89111
+1991,1,era,1980–1999,7014
+1991,1,size,1 unit,29834
+1991,1,size,2 units,45360
+1991,1,size,3–5 units,37534
+1991,1,size,6–12 units,18299
+1991,1,size,13–99 units,212890
+1991,1,size,100+ units,96575
+1991,1,total,All,440493
+1991,1,type,"Owner, single-family",27514
+1991,1,type,"Owner, multifamily",41303
+1991,1,type,"Vacant, for sale",4078
+1991,1,type,Market-rate rental,51767
+1991,1,type,Rent stabilized,175538
+1991,1,type,Rent controlled,12379
+1991,1,type,Other regulated,63858
+1991,1,type,"Vacant, for rent",13078
+1991,1,type,"NYCHA, occupied",37876
+1991,1,type,"NYCHA, vacant",846
+1991,1,type,"Vacant, off the market",12256
+1991,2,era,Before 1901,62424
+1991,2,era,1901–1919,133890
+1991,2,era,1920–1929,239748
+1991,2,era,1930–1946,204673
+1991,2,era,1947–1959,111754
+1991,2,era,1960–1979,102032
+1991,2,era,1980–1999,17512
+1991,2,size,1 unit,84354
+1991,2,size,2 units,179697
+1991,2,size,3–5 units,150621
+1991,2,size,6–12 units,108061
+1991,2,size,13–99 units,255874
+1991,2,size,100+ units,93427
+1991,2,total,All,872033
+1991,2,type,"Owner, single-family",72629
+1991,2,type,"Owner, multifamily",133984
+1991,2,type,"Vacant, for sale",8322
+1991,2,type,Market-rate rental,206684
+1991,2,type,Rent stabilized,259238
+1991,2,type,Rent controlled,34292
+1991,2,type,Other regulated,54779
+1991,2,type,"Vacant, for rent",18714
+1991,2,type,"NYCHA, occupied",59116
+1991,2,type,"NYCHA, vacant",782
+1991,2,type,"Vacant, off the market",23492
+1991,3,era,Before 1901,112134
+1991,3,era,1901–1919,152602
+1991,3,era,1920–1929,171435
+1991,3,era,1930–1946,65174
+1991,3,era,1947–1959,109301
+1991,3,era,1960–1979,123287
+1991,3,era,1980–1999,39079
+1991,3,size,1 unit,1372
+1991,3,size,2 units,4692
+1991,3,size,3–5 units,15861
+1991,3,size,6–12 units,66324
+1991,3,size,13–99 units,366434
+1991,3,size,100+ units,318329
+1991,3,total,All,773012
+1991,3,type,"Owner, single-family",845
+1991,3,type,"Owner, multifamily",123225
+1991,3,type,"Vacant, for sale",4412
+1991,3,type,Market-rate rental,48963
+1991,3,type,Rent stabilized,355769
+1991,3,type,Rent controlled,52275
+1991,3,type,Other regulated,68232
+1991,3,type,"Vacant, for rent",26276
+1991,3,type,"NYCHA, occupied",55150
+1991,3,type,"NYCHA, vacant",585
+1991,3,type,"Vacant, off the market",37281
+1991,4,era,Before 1901,3522
+1991,4,era,1901–1919,48267
+1991,4,era,1920–1929,144497
+1991,4,era,1930–1946,185268
+1991,4,era,1947–1959,164770
+1991,4,era,1960–1979,188577
+1991,4,era,1980–1999,18523
+1991,4,size,1 unit,184295
+1991,4,size,2 units,159222
+1991,4,size,3–5 units,92836
+1991,4,size,6–12 units,41069
+1991,4,size,13–99 units,178562
+1991,4,size,100+ units,97441
+1991,4,total,All,753425
+1991,4,type,"Owner, single-family",157838
+1991,4,type,"Owner, multifamily",147669
+1991,4,type,"Vacant, for sale",9034
+1991,4,type,Market-rate rental,168549
+1991,4,type,Rent stabilized,172499
+1991,4,type,Rent controlled,24672
+1991,4,type,Other regulated,22322
+1991,4,type,"Vacant, for rent",15106
+1991,4,type,"NYCHA, occupied",17327
+1991,4,type,"NYCHA, vacant",260
+1991,4,type,"Vacant, off the market",18149
+1991,5,era,Before 1901,912
+1991,5,era,1901–1919,2418
+1991,5,era,1920–1929,7074
+1991,5,era,1930–1946,30704
+1991,5,era,1947–1959,20678
+1991,5,era,1960–1979,59573
+1991,5,era,1980–1999,20439
+1991,5,size,1 unit,65316
+1991,5,size,2 units,51029
+1991,5,size,3–5 units,7493
+1991,5,size,6–12 units,4179
+1991,5,size,13–99 units,6973
+1991,5,size,100+ units,6808
+1991,5,total,All,141799
+1991,5,type,"Owner, single-family",58115
+1991,5,type,"Owner, multifamily",26035
+1991,5,type,"Vacant, for sale",2011
+1991,5,type,Market-rate rental,35074
+1991,5,type,Rent stabilized,8031
+1991,5,type,Rent controlled,794
+1991,5,type,Other regulated,1586
+1991,5,type,"Vacant, for rent",2196
+1991,5,type,"NYCHA, occupied",4784
+1991,5,type,"Vacant, off the market",3173
+1993,0,era,Before 1901,178309
+1993,0,era,1901–1919,388211
+1993,0,era,1920–1929,713856
+1993,0,era,1930–1946,542786
+1993,0,era,1947–1959,478149
+1993,0,era,1960–1979,561045
+1993,0,era,1980–1999,114482
+1993,0,size,1 unit,362268
+1993,0,size,2 units,429617
+1993,0,size,3–5 units,312537
+1993,0,size,6–12 units,236468
+1993,0,size,13–99 units,1042097
+1993,0,size,100+ units,593850
+1993,0,total,All,2976837
+1993,0,type,"Owner, single-family",310113
+1993,0,type,"Owner, multifamily",453260
+1993,0,type,"Vacant, for sale",18139
+1993,0,type,Market-rate rental,551205
+1993,0,type,Rent stabilized,975342
+1993,0,type,Rent controlled,101339
+1993,0,type,Other regulated,210991
+1993,0,type,"Vacant, for rent",70643
+1993,0,type,"NYCHA, occupied",172974
+1993,0,type,"NYCHA, vacant",1792
+1993,0,type,"Vacant, off the market",111038
+1993,1,era,Before 1901,2720
+1993,1,era,1901–1919,55805
+1993,1,era,1920–1929,156153
+1993,1,era,1930–1946,62823
+1993,1,era,1947–1959,66941
+1993,1,era,1960–1979,87348
+1993,1,era,1980–1999,8776
+1993,1,size,1 unit,27140
+1993,1,size,2 units,47217
+1993,1,size,3–5 units,39223
+1993,1,size,6–12 units,16683
+1993,1,size,13–99 units,217905
+1993,1,size,100+ units,92397
+1993,1,total,All,440565
+1993,1,type,"Owner, single-family",23923
+1993,1,type,"Owner, multifamily",42624
+1993,1,type,"Vacant, for sale",2042
+1993,1,type,Market-rate rental,56618
+1993,1,type,Rent stabilized,177071
+1993,1,type,Rent controlled,10269
+1993,1,type,Other regulated,63694
+1993,1,type,"Vacant, for rent",14468
+1993,1,type,"NYCHA, occupied",37508
+1993,1,type,"NYCHA, vacant",507
+1993,1,type,"Vacant, off the market",11842
+1993,2,era,Before 1901,64858
+1993,2,era,1901–1919,130361
+1993,2,era,1920–1929,239041
+1993,2,era,1930–1946,203653
+1993,2,era,1947–1959,110020
+1993,2,era,1960–1979,100601
+1993,2,era,1980–1999,18878
+1993,2,size,1 unit,85693
+1993,2,size,2 units,178564
+1993,2,size,3–5 units,153449
+1993,2,size,6–12 units,106938
+1993,2,size,13–99 units,252911
+1993,2,size,100+ units,89857
+1993,2,total,All,867412
+1993,2,type,"Owner, single-family",72735
+1993,2,type,"Owner, multifamily",136421
+1993,2,type,"Vacant, for sale",4926
+1993,2,type,Market-rate rental,214380
+1993,2,type,Rent stabilized,254529
+1993,2,type,Rent controlled,26644
+1993,2,type,Other regulated,51586
+1993,2,type,"Vacant, for rent",19993
+1993,2,type,"NYCHA, occupied",59623
+1993,2,type,"NYCHA, vacant",343
+1993,2,type,"Vacant, off the market",26232
+1993,3,era,Before 1901,105943
+1993,3,era,1901–1919,155006
+1993,3,era,1920–1929,172581
+1993,3,era,1930–1946,66233
+1993,3,era,1947–1959,109508
+1993,3,era,1960–1979,123264
+1993,3,era,1980–1999,43945
+1993,3,size,1 unit,1427
+1993,3,size,2 units,4526
+1993,3,size,3–5 units,14948
+1993,3,size,6–12 units,62591
+1993,3,size,13–99 units,378288
+1993,3,size,100+ units,314701
+1993,3,total,All,776481
+1993,3,type,"Owner, single-family",1050
+1993,3,type,"Owner, multifamily",115258
+1993,3,type,"Vacant, for sale",5013
+1993,3,type,Market-rate rental,60457
+1993,3,type,Rent stabilized,352232
+1993,3,type,Rent controlled,46899
+1993,3,type,Other regulated,72490
+1993,3,type,"Vacant, for rent",20694
+1993,3,type,"NYCHA, occupied",53695
+1993,3,type,"NYCHA, vacant",941
+1993,3,type,"Vacant, off the market",47752
+1993,4,era,Before 1901,4033
+1993,4,era,1901–1919,44539
+1993,4,era,1920–1929,139089
+1993,4,era,1930–1946,179881
+1993,4,era,1947–1959,171793
+1993,4,era,1960–1979,190184
+1993,4,era,1980–1999,20269
+1993,4,size,1 unit,180578
+1993,4,size,2 units,150939
+1993,4,size,3–5 units,98347
+1993,4,size,6–12 units,44634
+1993,4,size,13–99 units,183554
+1993,4,size,100+ units,91736
+1993,4,total,All,749788
+1993,4,type,"Owner, single-family",151535
+1993,4,type,"Owner, multifamily",134124
+1993,4,type,"Vacant, for sale",5797
+1993,4,type,Market-rate rental,186418
+1993,4,type,Rent stabilized,182055
+1993,4,type,Rent controlled,16490
+1993,4,type,Other regulated,21603
+1993,4,type,"Vacant, for rent",13295
+1993,4,type,"NYCHA, occupied",16827
+1993,4,type,"Vacant, off the market",21644
+1993,5,era,Before 1901,756
+1993,5,era,1901–1919,2499
+1993,5,era,1920–1929,6991
+1993,5,era,1930–1946,30196
+1993,5,era,1947–1959,19887
+1993,5,era,1960–1979,59648
+1993,5,era,1980–1999,22614
+1993,5,size,1 unit,67430
+1993,5,size,2 units,48372
+1993,5,size,3–5 units,6570
+1993,5,size,6–12 units,5621
+1993,5,size,13–99 units,9440
+1993,5,size,100+ units,5157
+1993,5,total,All,142590
+1993,5,type,"Owner, single-family",60871
+1993,5,type,"Owner, multifamily",24832
+1993,5,type,"Vacant, for sale",361
+1993,5,type,Market-rate rental,33333
+1993,5,type,Rent stabilized,9455
+1993,5,type,Rent controlled,1037
+1993,5,type,Other regulated,1619
+1993,5,type,"Vacant, for rent",2193
+1993,5,type,"NYCHA, occupied",5321
+1993,5,type,"Vacant, off the market",3568
+1996,0,era,Before 1901,171099
+1996,0,era,1901–1919,385820
+1996,0,era,1920–1929,709411
+1996,0,era,1930–1946,556542
+1996,0,era,1947–1959,477147
+1996,0,era,1960–1979,563243
+1996,0,era,1980–1999,132015
+1996,0,size,1 unit,356463
+1996,0,size,2 units,442124
+1996,0,size,3–5 units,324375
+1996,0,size,6–12 units,244669
+1996,0,size,13–99 units,1052364
+1996,0,size,100+ units,575281
+1996,0,total,All,2995276
+1996,0,type,"Owner, single-family",304389
+1996,0,type,"Owner, multifamily",479160
+1996,0,type,"Vacant, for sale",21454
+1996,0,type,Market-rate rental,545198
+1996,0,type,Rent stabilized,1014751
+1996,0,type,Rent controlled,70572
+1996,0,type,Other regulated,200631
+1996,0,type,"Vacant, for rent",76933
+1996,0,type,"NYCHA, occupied",165647
+1996,0,type,"NYCHA, vacant",6450
+1996,0,type,"Vacant, off the market",110090
+1996,1,era,Before 1901,3362
+1996,1,era,1901–1919,56830
+1996,1,era,1920–1929,155082
+1996,1,era,1930–1946,65215
+1996,1,era,1947–1959,68242
+1996,1,era,1960–1979,87479
+1996,1,era,1980–1999,11128
+1996,1,size,1 unit,26255
+1996,1,size,2 units,51970
+1996,1,size,3–5 units,42386
+1996,1,size,6–12 units,23950
+1996,1,size,13–99 units,220950
+1996,1,size,100+ units,81828
+1996,1,total,All,447340
+1996,1,type,"Owner, single-family",21516
+1996,1,type,"Owner, multifamily",43407
+1996,1,type,"Vacant, for sale",1955
+1996,1,type,Market-rate rental,59371
+1996,1,type,Rent stabilized,184152
+1996,1,type,Rent controlled,9428
+1996,1,type,Other regulated,57006
+1996,1,type,"Vacant, for rent",19385
+1996,1,type,"NYCHA, occupied",36894
+1996,1,type,"NYCHA, vacant",1062
+1996,1,type,"Vacant, off the market",13164
+1996,2,era,Before 1901,60314
+1996,2,era,1901–1919,129841
+1996,2,era,1920–1929,242315
+1996,2,era,1930–1946,206329
+1996,2,era,1947–1959,110083
+1996,2,era,1960–1979,104212
+1996,2,era,1980–1999,22448
+1996,2,size,1 unit,83778
+1996,2,size,2 units,177483
+1996,2,size,3–5 units,160906
+1996,2,size,6–12 units,105087
+1996,2,size,13–99 units,256037
+1996,2,size,100+ units,92252
+1996,2,total,All,875542
+1996,2,type,"Owner, single-family",70641
+1996,2,type,"Owner, multifamily",139040
+1996,2,type,"Vacant, for sale",3852
+1996,2,type,Market-rate rental,208551
+1996,2,type,Rent stabilized,267466
+1996,2,type,Rent controlled,19111
+1996,2,type,Other regulated,52372
+1996,2,type,"Vacant, for rent",22770
+1996,2,type,"NYCHA, occupied",56364
+1996,2,type,"NYCHA, vacant",3523
+1996,2,type,"Vacant, off the market",31854
+1996,3,era,Before 1901,102592
+1996,3,era,1901–1919,152217
+1996,3,era,1920–1929,168248
+1996,3,era,1930–1946,73493
+1996,3,era,1947–1959,107878
+1996,3,era,1960–1979,121899
+1996,3,era,1980–1999,48646
+1996,3,size,1 unit,1066
+1996,3,size,2 units,3252
+1996,3,size,3–5 units,14727
+1996,3,size,6–12 units,63994
+1996,3,size,13–99 units,381396
+1996,3,size,100+ units,310538
+1996,3,total,All,774973
+1996,3,type,"Owner, single-family",649
+1996,3,type,"Owner, multifamily",130013
+1996,3,type,"Vacant, for sale",6319
+1996,3,type,Market-rate rental,55151
+1996,3,type,Rent stabilized,368355
+1996,3,type,Rent controlled,30939
+1996,3,type,Other regulated,67685
+1996,3,type,"Vacant, for rent",18817
+1996,3,type,"NYCHA, occupied",51151
+1996,3,type,"NYCHA, vacant",1517
+1996,3,type,"Vacant, off the market",44378
+1996,4,era,Before 1901,3954
+1996,4,era,1901–1919,44556
+1996,4,era,1920–1929,136940
+1996,4,era,1930–1946,182071
+1996,4,era,1947–1959,170793
+1996,4,era,1960–1979,189946
+1996,4,era,1980–1999,23221
+1996,4,size,1 unit,176557
+1996,4,size,2 units,162371
+1996,4,size,3–5 units,97782
+1996,4,size,6–12 units,45686
+1996,4,size,13–99 units,184143
+1996,4,size,100+ units,84943
+1996,4,total,All,751481
+1996,4,type,"Owner, single-family",150300
+1996,4,type,"Owner, multifamily",143534
+1996,4,type,"Vacant, for sale",7186
+1996,4,type,Market-rate rental,186043
+1996,4,type,Rent stabilized,185240
+1996,4,type,Rent controlled,10497
+1996,4,type,Other regulated,22026
+1996,4,type,"Vacant, for rent",13846
+1996,4,type,"NYCHA, occupied",16337
+1996,4,type,"NYCHA, vacant",175
+1996,4,type,"Vacant, off the market",16297
+1996,5,era,Before 1901,876
+1996,5,era,1901–1919,2375
+1996,5,era,1920–1929,6826
+1996,5,era,1930–1946,29432
+1996,5,era,1947–1959,20151
+1996,5,era,1960–1979,59707
+1996,5,era,1980–1999,26573
+1996,5,size,1 unit,68809
+1996,5,size,2 units,47048
+1996,5,size,3–5 units,8574
+1996,5,size,6–12 units,5952
+1996,5,size,13–99 units,9837
+1996,5,size,100+ units,5720
+1996,5,total,All,145940
+1996,5,type,"Owner, single-family",61283
+1996,5,type,"Owner, multifamily",23166
+1996,5,type,"Vacant, for sale",2143
+1996,5,type,Market-rate rental,36082
+1996,5,type,Rent stabilized,9538
+1996,5,type,Rent controlled,597
+1996,5,type,Other regulated,1544
+1996,5,type,"Vacant, for rent",2117
+1996,5,type,"NYCHA, occupied",4900
+1996,5,type,"NYCHA, vacant",173
+1996,5,type,"Vacant, off the market",4399
+1999,0,era,Before 1901,164454
+1999,0,era,1901–1919,380843
+1999,0,era,1920–1929,705181
+1999,0,era,1930–1946,571557
+1999,0,era,1947–1959,492976
+1999,0,era,1960–1979,567334
+1999,0,era,1980–1999,156451
+1999,0,size,1 unit,379027
+1999,0,size,2 units,431952
+1999,0,size,3–5 units,327533
+1999,0,size,6–12 units,238504
+1999,0,size,13–99 units,1049258
+1999,0,size,100+ units,612523
+1999,0,total,All,3038796
+1999,0,type,"Owner, single-family",329057
+1999,0,type,"Owner, multifamily",531224
+1999,0,type,"Vacant, for sale",16269
+1999,0,type,Market-rate rental,572862
+1999,0,type,Rent stabilized,1020588
+1999,0,type,Rent controlled,52562
+1999,0,type,Other regulated,192783
+1999,0,type,"Vacant, for rent",61818
+1999,0,type,"NYCHA, occupied",169339
+1999,0,type,"NYCHA, vacant",3323
+1999,0,type,"Vacant, off the market",88973
+1999,1,era,Before 1901,3526
+1999,1,era,1901–1919,54538
+1999,1,era,1920–1929,155433
+1999,1,era,1930–1946,64934
+1999,1,era,1947–1959,69103
+1999,1,era,1960–1979,87045
+1999,1,era,1980–1999,14692
+1999,1,size,1 unit,29179
+1999,1,size,2 units,47397
+1999,1,size,3–5 units,44776
+1999,1,size,6–12 units,21192
+1999,1,size,13–99 units,215258
+1999,1,size,100+ units,91469
+1999,1,total,All,449271
+1999,1,type,"Owner, single-family",24478
+1999,1,type,"Owner, multifamily",46605
+1999,1,type,"Vacant, for sale",840
+1999,1,type,Market-rate rental,64365
+1999,1,type,Rent stabilized,186928
+1999,1,type,Rent controlled,4292
+1999,1,type,Other regulated,56241
+1999,1,type,"Vacant, for rent",16258
+1999,1,type,"NYCHA, occupied",36131
+1999,1,type,"NYCHA, vacant",1514
+1999,1,type,"Vacant, off the market",11619
+1999,2,era,Before 1901,62072
+1999,2,era,1901–1919,124561
+1999,2,era,1920–1929,236019
+1999,2,era,1930–1946,206751
+1999,2,era,1947–1959,110091
+1999,2,era,1960–1979,102401
+1999,2,era,1980–1999,26813
+1999,2,size,1 unit,84003
+1999,2,size,2 units,180114
+1999,2,size,3–5 units,149468
+1999,2,size,6–12 units,109230
+1999,2,size,13–99 units,256266
+1999,2,size,100+ units,89627
+1999,2,total,All,868708
+1999,2,type,"Owner, single-family",69259
+1999,2,type,"Owner, multifamily",151523
+1999,2,type,"Vacant, for sale",3658
+1999,2,type,Market-rate rental,208790
+1999,2,type,Rent stabilized,270294
+1999,2,type,Rent controlled,14429
+1999,2,type,Other regulated,49485
+1999,2,type,"Vacant, for rent",19206
+1999,2,type,"NYCHA, occupied",57513
+1999,2,type,"NYCHA, vacant",776
+1999,2,type,"Vacant, off the market",23775
+1999,3,era,Before 1901,94109
+1999,3,era,1901–1919,155748
+1999,3,era,1920–1929,165699
+1999,3,era,1930–1946,80640
+1999,3,era,1947–1959,110096
+1999,3,era,1960–1979,123304
+1999,3,era,1980–1999,52455
+1999,3,size,1 unit,2215
+1999,3,size,2 units,3190
+1999,3,size,3–5 units,16125
+1999,3,size,6–12 units,58315
+1999,3,size,13–99 units,383828
+1999,3,size,100+ units,318379
+1999,3,total,All,782052
+1999,3,type,"Owner, single-family",1471
+1999,3,type,"Owner, multifamily",151639
+1999,3,type,"Vacant, for sale",5875
+1999,3,type,Market-rate rental,78552
+1999,3,type,Rent stabilized,354595
+1999,3,type,Rent controlled,24184
+1999,3,type,Other regulated,63797
+1999,3,type,"Vacant, for rent",14205
+1999,3,type,"NYCHA, occupied",53199
+1999,3,type,"NYCHA, vacant",611
+1999,3,type,"Vacant, off the market",33923
+1999,4,era,Before 1901,4016
+1999,4,era,1901–1919,43625
+1999,4,era,1920–1929,141449
+1999,4,era,1930–1946,189546
+1999,4,era,1947–1959,182473
+1999,4,era,1960–1979,194309
+1999,4,era,1980–1999,30654
+1999,4,size,1 unit,186707
+1999,4,size,2 units,154052
+1999,4,size,3–5 units,108567
+1999,4,size,6–12 units,44277
+1999,4,size,13–99 units,184802
+1999,4,size,100+ units,107666
+1999,4,total,All,786072
+1999,4,type,"Owner, single-family",165038
+1999,4,type,"Owner, multifamily",158486
+1999,4,type,"Vacant, for sale",5004
+1999,4,type,Market-rate rental,185273
+1999,4,type,Rent stabilized,198244
+1999,4,type,Rent controlled,9251
+1999,4,type,Other regulated,22295
+1999,4,type,"Vacant, for rent",8866
+1999,4,type,"NYCHA, occupied",17149
+1999,4,type,"NYCHA, vacant",422
+1999,4,type,"Vacant, off the market",16042
+1999,5,era,Before 1901,731
+1999,5,era,1901–1919,2371
+1999,5,era,1920–1929,6580
+1999,5,era,1930–1946,29686
+1999,5,era,1947–1959,21213
+1999,5,era,1960–1979,60275
+1999,5,era,1980–1999,31837
+1999,5,size,1 unit,76922
+1999,5,size,2 units,47198
+1999,5,size,3–5 units,8598
+1999,5,size,6–12 units,5491
+1999,5,size,13–99 units,9104
+1999,5,size,100+ units,5381
+1999,5,total,All,152694
+1999,5,type,"Owner, single-family",68810
+1999,5,type,"Owner, multifamily",22971
+1999,5,type,"Vacant, for sale",891
+1999,5,type,Market-rate rental,35883
+1999,5,type,Rent stabilized,10526
+1999,5,type,Rent controlled,406
+1999,5,type,Other regulated,965
+1999,5,type,"Vacant, for rent",3283
+1999,5,type,"NYCHA, occupied",5346
+1999,5,type,"Vacant, off the market",3613
+2002,0,era,Before 1901,148036
+2002,0,era,1901–1919,431908
+2002,0,era,1920–1929,760635
+2002,0,era,1930–1946,632021
+2002,0,era,1947–1959,475352
+2002,0,era,1960–1979,555473
+2002,0,era,1980–1999,205163
+2002,0,size,1 unit,423095
+2002,0,size,2 units,471333
+2002,0,size,3–5 units,365926
+2002,0,size,6–12 units,258421
+2002,0,size,13–99 units,1070517
+2002,0,size,100+ units,619295
+2002,0,total,All,3208587
+2002,0,type,"Owner, single-family",370927
+2002,0,type,"Owner, multifamily",560636
+2002,0,type,"Vacant, for sale",14399
+2002,0,type,Market-rate rental,644991
+2002,0,type,Rent stabilized,1016489
+2002,0,type,Rent controlled,59324
+2002,0,type,Other regulated,178462
+2002,0,type,"Vacant, for rent",58469
+2002,0,type,"NYCHA, occupied",174490
+2002,0,type,"NYCHA, vacant",3585
+2002,0,type,"Vacant, off the market",126816
+2002,1,era,Before 1901,7041
+2002,1,era,1901–1919,61253
+2002,1,era,1920–1929,157664
+2002,1,era,1930–1946,64613
+2002,1,era,1947–1959,93646
+2002,1,era,1960–1979,85838
+2002,1,era,1980–1999,20951
+2002,1,size,1 unit,34804
+2002,1,size,2 units,60243
+2002,1,size,3–5 units,40696
+2002,1,size,6–12 units,14822
+2002,1,size,13–99 units,238255
+2002,1,size,100+ units,102187
+2002,1,total,All,491006
+2002,1,type,"Owner, single-family",28607
+2002,1,type,"Owner, multifamily",56061
+2002,1,type,"Vacant, for sale",1605
+2002,1,type,Market-rate rental,72550
+2002,1,type,Rent stabilized,206932
+2002,1,type,Rent controlled,5496
+2002,1,type,Other regulated,50574
+2002,1,type,"Vacant, for rent",11659
+2002,1,type,"NYCHA, occupied",42657
+2002,1,type,"NYCHA, vacant",936
+2002,1,type,"Vacant, off the market",13928
+2002,2,era,Before 1901,63294
+2002,2,era,1901–1919,160416
+2002,2,era,1920–1929,204008
+2002,2,era,1930–1946,248698
+2002,2,era,1947–1959,101803
+2002,2,era,1960–1979,119836
+2002,2,era,1980–1999,32031
+2002,2,size,1 unit,93817
+2002,2,size,2 units,180725
+2002,2,size,3–5 units,193175
+2002,2,size,6–12 units,105245
+2002,2,size,13–99 units,262703
+2002,2,size,100+ units,94420
+2002,2,total,All,930085
+2002,2,type,"Owner, single-family",79903
+2002,2,type,"Owner, multifamily",164967
+2002,2,type,"Vacant, for sale",3817
+2002,2,type,Market-rate rental,246031
+2002,2,type,Rent stabilized,270405
+2002,2,type,Rent controlled,15949
+2002,2,type,Other regulated,44408
+2002,2,type,"Vacant, for rent",16496
+2002,2,type,"NYCHA, occupied",57894
+2002,2,type,"NYCHA, vacant",1328
+2002,2,type,"Vacant, off the market",28887
+2002,3,era,Before 1901,72073
+2002,3,era,1901–1919,159842
+2002,3,era,1920–1929,180864
+2002,3,era,1930–1946,74463
+2002,3,era,1947–1959,88780
+2002,3,era,1960–1979,156273
+2002,3,era,1980–1999,66564
+2002,3,size,1 unit,2245
+2002,3,size,2 units,2483
+2002,3,size,3–5 units,19782
+2002,3,size,6–12 units,75546
+2002,3,size,13–99 units,378729
+2002,3,size,100+ units,320076
+2002,3,total,All,798859
+2002,3,type,"Owner, single-family",1435
+2002,3,type,"Owner, multifamily",146793
+2002,3,type,"Vacant, for sale",4294
+2002,3,type,Market-rate rental,94617
+2002,3,type,Rent stabilized,338386
+2002,3,type,Rent controlled,27537
+2002,3,type,Other regulated,56453
+2002,3,type,"Vacant, for rent",21729
+2002,3,type,"NYCHA, occupied",54850
+2002,3,type,"NYCHA, vacant",841
+2002,3,type,"Vacant, off the market",51925
+2002,4,era,Before 1901,735
+2002,4,era,1901–1919,41096
+2002,4,era,1920–1929,202181
+2002,4,era,1930–1946,224135
+2002,4,era,1947–1959,173991
+2002,4,era,1960–1979,141665
+2002,4,era,1980–1999,36902
+2002,4,size,1 unit,206609
+2002,4,size,2 units,178791
+2002,4,size,3–5 units,102558
+2002,4,size,6–12 units,58147
+2002,4,size,13–99 units,182873
+2002,4,size,100+ units,91725
+2002,4,total,All,820704
+2002,4,type,"Owner, single-family",184518
+2002,4,type,"Owner, multifamily",166585
+2002,4,type,"Vacant, for sale",3493
+2002,4,type,Market-rate rental,192040
+2002,4,type,Rent stabilized,190428
+2002,4,type,Rent controlled,10342
+2002,4,type,Other regulated,23803
+2002,4,type,"Vacant, for rent",7452
+2002,4,type,"NYCHA, occupied",16018
+2002,4,type,"NYCHA, vacant",206
+2002,4,type,"Vacant, off the market",25819
+2002,5,era,Before 1901,4893
+2002,5,era,1901–1919,9301
+2002,5,era,1920–1929,15918
+2002,5,era,1930–1946,20112
+2002,5,era,1947–1959,17132
+2002,5,era,1960–1979,51861
+2002,5,era,1980–1999,48716
+2002,5,size,1 unit,85620
+2002,5,size,2 units,49090
+2002,5,size,3–5 units,9716
+2002,5,size,6–12 units,4661
+2002,5,size,13–99 units,7958
+2002,5,size,100+ units,10888
+2002,5,total,All,167932
+2002,5,type,"Owner, single-family",76463
+2002,5,type,"Owner, multifamily",26229
+2002,5,type,"Vacant, for sale",1190
+2002,5,type,Market-rate rental,39754
+2002,5,type,Rent stabilized,10338
+2002,5,type,Other regulated,3224
+2002,5,type,"Vacant, for rent",1134
+2002,5,type,"NYCHA, occupied",3071
+2002,5,type,"NYCHA, vacant",273
+2002,5,type,"Vacant, off the market",6258
+2005,0,era,Before 1901,143852
+2005,0,era,1901–1919,429841
+2005,0,era,1920–1929,719927
+2005,0,era,1930–1946,649888
+2005,0,era,1947–1959,482470
+2005,0,era,1960–1979,577838
+2005,0,era,1980–1999,257040
+2005,0,size,1 unit,419106
+2005,0,size,2 units,508914
+2005,0,size,3–5 units,359512
+2005,0,size,6–12 units,262880
+2005,0,size,13–99 units,1073410
+2005,0,size,100+ units,637034
+2005,0,total,All,3260856
+2005,0,type,"Owner, single-family",368637
+2005,0,type,"Owner, multifamily",596608
+2005,0,type,"Vacant, for sale",21058
+2005,0,type,Market-rate rental,668711
+2005,0,type,Rent stabilized,1015655
+2005,0,type,Rent controlled,43317
+2005,0,type,Other regulated,177530
+2005,0,type,"Vacant, for rent",61737
+2005,0,type,"NYCHA, occupied",167539
+2005,0,type,"NYCHA, vacant",3353
+2005,0,type,"Vacant, off the market",136712
+2005,1,era,Before 1901,6696
+2005,1,era,1901–1919,62266
+2005,1,era,1920–1929,150487
+2005,1,era,1930–1946,66358
+2005,1,era,1947–1959,93342
+2005,1,era,1960–1979,92327
+2005,1,era,1980–1999,27553
+2005,1,size,1 unit,34536
+2005,1,size,2 units,67349
+2005,1,size,3–5 units,37324
+2005,1,size,6–12 units,15795
+2005,1,size,13–99 units,249441
+2005,1,size,100+ units,94584
+2005,1,total,All,499029
+2005,1,type,"Owner, single-family",28162
+2005,1,type,"Owner, multifamily",61504
+2005,1,type,"Vacant, for sale",1000
+2005,1,type,Market-rate rental,65661
+2005,1,type,Rent stabilized,217048
+2005,1,type,Rent controlled,3985
+2005,1,type,Other regulated,58035
+2005,1,type,"Vacant, for rent",9194
+2005,1,type,"NYCHA, occupied",37851
+2005,1,type,"NYCHA, vacant",758
+2005,1,type,"Vacant, off the market",15830
+2005,2,era,Before 1901,59289
+2005,2,era,1901–1919,161489
+2005,2,era,1920–1929,194792
+2005,2,era,1930–1946,260305
+2005,2,era,1947–1959,102476
+2005,2,era,1960–1979,123575
+2005,2,era,1980–1999,42804
+2005,2,size,1 unit,88375
+2005,2,size,2 units,186730
+2005,2,size,3–5 units,197865
+2005,2,size,6–12 units,108102
+2005,2,size,13–99 units,257220
+2005,2,size,100+ units,106439
+2005,2,total,All,944731
+2005,2,type,"Owner, single-family",74451
+2005,2,type,"Owner, multifamily",172609
+2005,2,type,"Vacant, for sale",5817
+2005,2,type,Market-rate rental,243291
+2005,2,type,Rent stabilized,270110
+2005,2,type,Rent controlled,10567
+2005,2,type,Other regulated,46940
+2005,2,type,"Vacant, for rent",17973
+2005,2,type,"NYCHA, occupied",59585
+2005,2,type,"Vacant, off the market",43389
+2005,3,era,Before 1901,72653
+2005,3,era,1901–1919,157701
+2005,3,era,1920–1929,170453
+2005,3,era,1930–1946,80582
+2005,3,era,1947–1959,90625
+2005,3,era,1960–1979,157024
+2005,3,era,1980–1999,86226
+2005,3,size,1 unit,2714
+2005,3,size,2 units,2653
+2005,3,size,3–5 units,20897
+2005,3,size,6–12 units,75241
+2005,3,size,13–99 units,373618
+2005,3,size,100+ units,340141
+2005,3,total,All,815265
+2005,3,type,"Owner, single-family",2076
+2005,3,type,"Owner, multifamily",159060
+2005,3,type,"Vacant, for sale",5569
+2005,3,type,Market-rate rental,128543
+2005,3,type,Rent stabilized,324749
+2005,3,type,Rent controlled,23190
+2005,3,type,Other regulated,49491
+2005,3,type,"Vacant, for rent",20240
+2005,3,type,"NYCHA, occupied",50660
+2005,3,type,"NYCHA, vacant",2096
+2005,3,type,"Vacant, off the market",49591
+2005,4,era,Before 1901,1322
+2005,4,era,1901–1919,40302
+2005,4,era,1920–1929,190414
+2005,4,era,1930–1946,221039
+2005,4,era,1947–1959,179157
+2005,4,era,1960–1979,152236
+2005,4,era,1980–1999,43532
+2005,4,size,1 unit,205425
+2005,4,size,2 units,196653
+2005,4,size,3–5 units,96376
+2005,4,size,6–12 units,59449
+2005,4,size,13–99 units,184357
+2005,4,size,100+ units,85741
+2005,4,total,All,828001
+2005,4,type,"Owner, single-family",181531
+2005,4,type,"Owner, multifamily",175057
+2005,4,type,"Vacant, for sale",7603
+2005,4,type,Market-rate rental,192831
+2005,4,type,Rent stabilized,195351
+2005,4,type,Rent controlled,5575
+2005,4,type,Other regulated,19392
+2005,4,type,"Vacant, for rent",12021
+2005,4,type,"NYCHA, occupied",17030
+2005,4,type,"NYCHA, vacant",218
+2005,4,type,"Vacant, off the market",21393
+2005,5,era,Before 1901,3892
+2005,5,era,1901–1919,8082
+2005,5,era,1920–1929,13781
+2005,5,era,1930–1946,21604
+2005,5,era,1947–1959,16871
+2005,5,era,1960–1979,52676
+2005,5,era,1980–1999,56924
+2005,5,size,1 unit,88055
+2005,5,size,2 units,55528
+2005,5,size,3–5 units,7051
+2005,5,size,6–12 units,4292
+2005,5,size,13–99 units,8774
+2005,5,size,100+ units,10130
+2005,5,total,All,173830
+2005,5,type,"Owner, single-family",82417
+2005,5,type,"Owner, multifamily",28378
+2005,5,type,"Vacant, for sale",1068
+2005,5,type,Market-rate rental,38386
+2005,5,type,Rent stabilized,8397
+2005,5,type,Other regulated,3673
+2005,5,type,"Vacant, for rent",2309
+2005,5,type,"NYCHA, occupied",2413
+2005,5,type,"NYCHA, vacant",281
+2005,5,type,"Vacant, off the market",6508
+2008,0,era,Before 1901,145306
+2008,0,era,1901–1919,420961
+2008,0,era,1920–1929,711695
+2008,0,era,1930–1946,646963
+2008,0,era,1947–1959,465034
+2008,0,era,1960–1979,577764
+2008,0,era,1980–1999,205860
+2008,0,era,2000 or later,154812
+2008,0,size,1 unit,425657
+2008,0,size,2 units,494220
+2008,0,size,3–5 units,382313
+2008,0,size,6–12 units,273237
+2008,0,size,13–99 units,1103243
+2008,0,size,100+ units,649725
+2008,0,total,All,3328395
+2008,0,type,"Owner, single-family",364019
+2008,0,type,"Owner, multifamily",620625
+2008,0,type,"Vacant, for sale",25963
+2008,0,type,Market-rate rental,755421
+2008,0,type,Rent stabilized,981735
+2008,0,type,Rent controlled,39901
+2008,0,type,Other regulated,155788
+2008,0,type,"Vacant, for rent",61478
+2008,0,type,"NYCHA, occupied",183809
+2008,0,type,"NYCHA, vacant",1530
+2008,0,type,"Vacant, off the market",138126
+2008,1,era,Before 1901,5691
+2008,1,era,1901–1919,61048
+2008,1,era,1920–1929,146044
+2008,1,era,1930–1946,70418
+2008,1,era,1947–1959,89552
+2008,1,era,1960–1979,90352
+2008,1,era,1980–1999,24746
+2008,1,era,2000 or later,21832
+2008,1,size,1 unit,36405
+2008,1,size,2 units,60857
+2008,1,size,3–5 units,46408
+2008,1,size,6–12 units,17160
+2008,1,size,13–99 units,253950
+2008,1,size,100+ units,94903
+2008,1,total,All,509683
+2008,1,type,"Owner, single-family",28937
+2008,1,type,"Owner, multifamily",61930
+2008,1,type,"Vacant, for sale",2434
+2008,1,type,Market-rate rental,78429
+2008,1,type,Rent stabilized,215137
+2008,1,type,Rent controlled,3860
+2008,1,type,Other regulated,48223
+2008,1,type,"Vacant, for rent",12193
+2008,1,type,"NYCHA, occupied",43475
+2008,1,type,"Vacant, off the market",15066
+2008,2,era,Before 1901,59867
+2008,2,era,1901–1919,157584
+2008,2,era,1920–1929,195457
+2008,2,era,1930–1946,255342
+2008,2,era,1947–1959,100880
+2008,2,era,1960–1979,124001
+2008,2,era,1980–1999,34093
+2008,2,era,2000 or later,35525
+2008,2,size,1 unit,96102
+2008,2,size,2 units,178013
+2008,2,size,3–5 units,208530
+2008,2,size,6–12 units,107902
+2008,2,size,13–99 units,272905
+2008,2,size,100+ units,99295
+2008,2,total,All,962747
+2008,2,type,"Owner, single-family",78122
+2008,2,type,"Owner, multifamily",172186
+2008,2,type,"Vacant, for sale",7763
+2008,2,type,Market-rate rental,268898
+2008,2,type,Rent stabilized,269905
+2008,2,type,Rent controlled,10328
+2008,2,type,Other regulated,43657
+2008,2,type,"Vacant, for rent",15160
+2008,2,type,"NYCHA, occupied",61092
+2008,2,type,"NYCHA, vacant",597
+2008,2,type,"Vacant, off the market",35039
+2008,3,era,Before 1901,75340
+2008,3,era,1901–1919,155313
+2008,3,era,1920–1929,168320
+2008,3,era,1930–1946,82806
+2008,3,era,1947–1959,90202
+2008,3,era,1960–1979,160717
+2008,3,era,1980–1999,65653
+2008,3,era,2000 or later,40429
+2008,3,size,1 unit,3722
+2008,3,size,2 units,3128
+2008,3,size,3–5 units,19091
+2008,3,size,6–12 units,76912
+2008,3,size,13–99 units,386207
+2008,3,size,100+ units,349719
+2008,3,total,All,838779
+2008,3,type,"Owner, single-family",2485
+2008,3,type,"Owner, multifamily",172330
+2008,3,type,"Vacant, for sale",5885
+2008,3,type,Market-rate rental,173475
+2008,3,type,Rent stabilized,292017
+2008,3,type,Rent controlled,20354
+2008,3,type,Other regulated,41296
+2008,3,type,"Vacant, for rent",16427
+2008,3,type,"NYCHA, occupied",59597
+2008,3,type,"NYCHA, vacant",179
+2008,3,type,"Vacant, off the market",54734
+2008,4,era,Before 1901,581
+2008,4,era,1901–1919,39457
+2008,4,era,1920–1929,188512
+2008,4,era,1930–1946,219783
+2008,4,era,1947–1959,167390
+2008,4,era,1960–1979,150583
+2008,4,era,1980–1999,36241
+2008,4,era,2000 or later,36167
+2008,4,size,1 unit,197506
+2008,4,size,2 units,195793
+2008,4,size,3–5 units,102238
+2008,4,size,6–12 units,65736
+2008,4,size,13–99 units,183396
+2008,4,size,100+ units,94045
+2008,4,total,All,838715
+2008,4,type,"Owner, single-family",173119
+2008,4,type,"Owner, multifamily",183461
+2008,4,type,"Vacant, for sale",7328
+2008,4,type,Market-rate rental,195067
+2008,4,type,Rent stabilized,196304
+2008,4,type,Rent controlled,5359
+2008,4,type,Other regulated,20785
+2008,4,type,"Vacant, for rent",14262
+2008,4,type,"NYCHA, occupied",16943
+2008,4,type,"NYCHA, vacant",469
+2008,4,type,"Vacant, off the market",25618
+2008,5,era,Before 1901,3827
+2008,5,era,1901–1919,7560
+2008,5,era,1920–1929,13363
+2008,5,era,1930–1946,18615
+2008,5,era,1947–1959,17009
+2008,5,era,1960–1979,52112
+2008,5,era,1980–1999,45127
+2008,5,era,2000 or later,20859
+2008,5,size,1 unit,91922
+2008,5,size,2 units,56428
+2008,5,size,3–5 units,6046
+2008,5,size,6–12 units,5527
+2008,5,size,13–99 units,6785
+2008,5,size,100+ units,11763
+2008,5,total,All,178471
+2008,5,type,"Owner, single-family",81357
+2008,5,type,"Owner, multifamily",30718
+2008,5,type,"Vacant, for sale",2554
+2008,5,type,Market-rate rental,39552
+2008,5,type,Rent stabilized,8372
+2008,5,type,Other regulated,1828
+2008,5,type,"Vacant, for rent",3436
+2008,5,type,"NYCHA, occupied",2702
+2008,5,type,"NYCHA, vacant",285
+2008,5,type,"Vacant, off the market",7668
+2011,0,era,Before 1901,141529
+2011,0,era,1901–1919,410870
+2011,0,era,1920–1929,721979
+2011,0,era,1930–1946,680607
+2011,0,era,1947–1959,458838
+2011,0,era,1960–1979,569814
+2011,0,era,1980–1999,194739
+2011,0,era,2000 or later,173665
+2011,0,size,1 unit,391105
+2011,0,size,2 units,493121
+2011,0,size,3–5 units,392148
+2011,0,size,6–12 units,270474
+2011,0,size,13–99 units,1119756
+2011,0,size,100+ units,685437
+2011,0,total,All,3352041
+2011,0,type,"Owner, single-family",333296
+2011,0,type,"Owner, multifamily",601145
+2011,0,type,"Vacant, for sale",29557
+2011,0,type,Market-rate rental,812123
+2011,0,type,Rent stabilized,960870
+2011,0,type,Rent controlled,38374
+2011,0,type,Other regulated,158126
+2011,0,type,"Vacant, for rent",68548
+2011,0,type,"NYCHA, occupied",184946
+2011,0,type,"NYCHA, vacant",588
+2011,0,type,"Vacant, off the market",164467
+2011,1,era,Before 1901,2681
+2011,1,era,1901–1919,52845
+2011,1,era,1920–1929,151793
+2011,1,era,1930–1946,93641
+2011,1,era,1947–1959,59332
+2011,1,era,1960–1979,95025
+2011,1,era,1980–1999,22306
+2011,1,era,2000 or later,32722
+2011,1,size,1 unit,28845
+2011,1,size,2 units,55289
+2011,1,size,3–5 units,51765
+2011,1,size,6–12 units,21280
+2011,1,size,13–99 units,253732
+2011,1,size,100+ units,99435
+2011,1,total,All,510347
+2011,1,type,"Owner, single-family",22880
+2011,1,type,"Owner, multifamily",56613
+2011,1,type,"Vacant, for sale",4280
+2011,1,type,Market-rate rental,76731
+2011,1,type,Rent stabilized,222586
+2011,1,type,Rent controlled,2392
+2011,1,type,Other regulated,44379
+2011,1,type,"Vacant, for rent",12519
+2011,1,type,"NYCHA, occupied",48074
+2011,1,type,"NYCHA, vacant",200
+2011,1,type,"Vacant, off the market",19692
+2011,2,era,Before 1901,58589
+2011,2,era,1901–1919,159595
+2011,2,era,1920–1929,227311
+2011,2,era,1930–1946,250939
+2011,2,era,1947–1959,111021
+2011,2,era,1960–1979,118704
+2011,2,era,1980–1999,28197
+2011,2,era,2000 or later,43140
+2011,2,size,1 unit,89047
+2011,2,size,2 units,182261
+2011,2,size,3–5 units,211531
+2011,2,size,6–12 units,114973
+2011,2,size,13–99 units,301229
+2011,2,size,100+ units,98455
+2011,2,total,All,997495
+2011,2,type,"Owner, single-family",74671
+2011,2,type,"Owner, multifamily",172056
+2011,2,type,"Vacant, for sale",10257
+2011,2,type,Market-rate rental,277224
+2011,2,type,Rent stabilized,288569
+2011,2,type,Rent controlled,10744
+2011,2,type,Other regulated,43944
+2011,2,type,"Vacant, for rent",18009
+2011,2,type,"NYCHA, occupied",62089
+2011,2,type,"NYCHA, vacant",177
+2011,2,type,"Vacant, off the market",39756
+2011,3,era,Before 1901,72388
+2011,3,era,1901–1919,155734
+2011,3,era,1920–1929,164745
+2011,3,era,1930–1946,90403
+2011,3,era,1947–1959,86145
+2011,3,era,1960–1979,151500
+2011,3,era,1980–1999,76597
+2011,3,era,2000 or later,43165
+2011,3,size,1 unit,3415
+2011,3,size,2 units,4649
+2011,3,size,3–5 units,21429
+2011,3,size,6–12 units,69552
+2011,3,size,13–99 units,372506
+2011,3,size,100+ units,369125
+2011,3,total,All,840676
+2011,3,type,"Owner, single-family",1748
+2011,3,type,"Owner, multifamily",167601
+2011,3,type,"Vacant, for sale",5603
+2011,3,type,Market-rate rental,203394
+2011,3,type,Rent stabilized,260148
+2011,3,type,Rent controlled,19723
+2011,3,type,Other regulated,47092
+2011,3,type,"Vacant, for rent",16638
+2011,3,type,"NYCHA, occupied",52754
+2011,3,type,"NYCHA, vacant",211
+2011,3,type,"Vacant, off the market",65764
+2011,4,era,Before 1901,3597
+2011,4,era,1901–1919,33988
+2011,4,era,1920–1929,166299
+2011,4,era,1930–1946,229327
+2011,4,era,1947–1959,181793
+2011,4,era,1960–1979,148681
+2011,4,era,1980–1999,24099
+2011,4,era,2000 or later,40662
+2011,4,size,1 unit,179874
+2011,4,size,2 units,194254
+2011,4,size,3–5 units,102633
+2011,4,size,6–12 units,60987
+2011,4,size,13–99 units,182309
+2011,4,size,100+ units,108389
+2011,4,total,All,828446
+2011,4,type,"Owner, single-family",155075
+2011,4,type,"Owner, multifamily",173408
+2011,4,type,"Vacant, for sale",8381
+2011,4,type,Market-rate rental,216470
+2011,4,type,Rent stabilized,182213
+2011,4,type,Rent controlled,5515
+2011,4,type,Other regulated,19943
+2011,4,type,"Vacant, for rent",17589
+2011,4,type,"NYCHA, occupied",17236
+2011,4,type,"Vacant, off the market",32616
+2011,5,era,Before 1901,4274
+2011,5,era,1901–1919,8707
+2011,5,era,1920–1929,11832
+2011,5,era,1930–1946,16298
+2011,5,era,1947–1959,20547
+2011,5,era,1960–1979,55903
+2011,5,era,1980–1999,43540
+2011,5,era,2000 or later,13975
+2011,5,size,1 unit,89924
+2011,5,size,2 units,56668
+2011,5,size,3–5 units,4790
+2011,5,size,6–12 units,3681
+2011,5,size,13–99 units,9981
+2011,5,size,100+ units,10034
+2011,5,total,All,175077
+2011,5,type,"Owner, single-family",78922
+2011,5,type,"Owner, multifamily",31467
+2011,5,type,"Vacant, for sale",1036
+2011,5,type,Market-rate rental,38305
+2011,5,type,Rent stabilized,7354
+2011,5,type,Other regulated,2769
+2011,5,type,"Vacant, for rent",3792
+2011,5,type,"NYCHA, occupied",4792
+2011,5,type,"Vacant, off the market",6639
+2014,0,era,Before 1901,134002
+2014,0,era,1901–1919,415756
+2014,0,era,1920–1929,716571
+2014,0,era,1930–1946,686205
+2014,0,era,1947–1959,451065
+2014,0,era,1960–1979,573981
+2014,0,era,1980–1999,194715
+2014,0,era,2000 or later,227797
+2014,0,size,1 unit,402609
+2014,0,size,2 units,522417
+2014,0,size,3–5 units,382663
+2014,0,size,6–12 units,266641
+2014,0,size,13–99 units,1115354
+2014,0,size,100+ units,710409
+2014,0,total,All,3400093
+2014,0,type,"Owner, single-family",336057
+2014,0,type,"Owner, multifamily",623770
+2014,0,type,"Vacant, for sale",17592
+2014,0,type,Market-rate rental,801203
+2014,0,type,Rent stabilized,1008096
+2014,0,type,Rent controlled,27039
+2014,0,type,Other regulated,143119
+2014,0,type,"Vacant, for rent",72932
+2014,0,type,"NYCHA, occupied",184853
+2014,0,type,"NYCHA, vacant",2861
+2014,0,type,"Vacant, off the market",182571
+2014,1,era,Before 1901,3027
+2014,1,era,1901–1919,54021
+2014,1,era,1920–1929,141140
+2014,1,era,1930–1946,99654
+2014,1,era,1947–1959,60575
+2014,1,era,1960–1979,97737
+2014,1,era,1980–1999,19010
+2014,1,era,2000 or later,42976
+2014,1,size,1 unit,29934
+2014,1,size,2 units,58472
+2014,1,size,3–5 units,48657
+2014,1,size,6–12 units,20201
+2014,1,size,13–99 units,265543
+2014,1,size,100+ units,95332
+2014,1,total,All,518140
+2014,1,type,"Owner, single-family",22634
+2014,1,type,"Owner, multifamily",58088
+2014,1,type,"Vacant, for sale",2545
+2014,1,type,Market-rate rental,80956
+2014,1,type,Rent stabilized,228534
+2014,1,type,Rent controlled,1146
+2014,1,type,Other regulated,39904
+2014,1,type,"Vacant, for rent",13968
+2014,1,type,"NYCHA, occupied",51054
+2014,1,type,"NYCHA, vacant",903
+2014,1,type,"Vacant, off the market",18409
+2014,2,era,Before 1901,58274
+2014,2,era,1901–1919,160557
+2014,2,era,1920–1929,223567
+2014,2,era,1930–1946,249608
+2014,2,era,1947–1959,108370
+2014,2,era,1960–1979,120456
+2014,2,era,1980–1999,29007
+2014,2,era,2000 or later,58018
+2014,2,size,1 unit,93403
+2014,2,size,2 units,203615
+2014,2,size,3–5 units,199771
+2014,2,size,6–12 units,110917
+2014,2,size,13–99 units,288450
+2014,2,size,100+ units,111702
+2014,2,total,All,1007856
+2014,2,type,"Owner, single-family",73353
+2014,2,type,"Owner, multifamily",185319
+2014,2,type,"Vacant, for sale",3788
+2014,2,type,Market-rate rental,269891
+2014,2,type,Rent stabilized,295557
+2014,2,type,Rent controlled,7292
+2014,2,type,Other regulated,40720
+2014,2,type,"Vacant, for rent",20184
+2014,2,type,"NYCHA, occupied",60059
+2014,2,type,"NYCHA, vacant",890
+2014,2,type,"Vacant, off the market",50803
+2014,3,era,Before 1901,65153
+2014,3,era,1901–1919,156728
+2014,3,era,1920–1929,168869
+2014,3,era,1930–1946,92315
+2014,3,era,1947–1959,84693
+2014,3,era,1960–1979,148668
+2014,3,era,1980–1999,78896
+2014,3,era,2000 or later,58542
+2014,3,size,1 unit,3539
+2014,3,size,2 units,5290
+2014,3,size,3–5 units,22080
+2014,3,size,6–12 units,68292
+2014,3,size,13–99 units,374346
+2014,3,size,100+ units,380318
+2014,3,total,All,853865
+2014,3,type,"Owner, single-family",2410
+2014,3,type,"Owner, multifamily",175964
+2014,3,type,"Vacant, for sale",4833
+2014,3,type,Market-rate rental,191480
+2014,3,type,Rent stabilized,283907
+2014,3,type,Rent controlled,14845
+2014,3,type,Other regulated,39133
+2014,3,type,"Vacant, for rent",23380
+2014,3,type,"NYCHA, occupied",53530
+2014,3,type,"NYCHA, vacant",874
+2014,3,type,"Vacant, off the market",63509
+2014,4,era,Before 1901,2743
+2014,4,era,1901–1919,34965
+2014,4,era,1920–1929,171432
+2014,4,era,1930–1946,228644
+2014,4,era,1947–1959,176463
+2014,4,era,1960–1979,152429
+2014,4,era,1980–1999,23792
+2014,4,era,2000 or later,51301
+2014,4,size,1 unit,185894
+2014,4,size,2 units,199152
+2014,4,size,3–5 units,104804
+2014,4,size,6–12 units,63527
+2014,4,size,13–99 units,176515
+2014,4,size,100+ units,111877
+2014,4,total,All,841768
+2014,4,type,"Owner, single-family",159322
+2014,4,type,"Owner, multifamily",176984
+2014,4,type,"Vacant, for sale",5260
+2014,4,type,Market-rate rental,220100
+2014,4,type,Rent stabilized,189343
+2014,4,type,Rent controlled,3756
+2014,4,type,Other regulated,19409
+2014,4,type,"Vacant, for rent",12031
+2014,4,type,"NYCHA, occupied",15857
+2014,4,type,"NYCHA, vacant",195
+2014,4,type,"Vacant, off the market",39511
+2014,5,era,Before 1901,4805
+2014,5,era,1901–1919,9485
+2014,5,era,1920–1929,11563
+2014,5,era,1930–1946,15984
+2014,5,era,1947–1959,20964
+2014,5,era,1960–1979,54691
+2014,5,era,1980–1999,44010
+2014,5,era,2000 or later,16960
+2014,5,size,1 unit,89838
+2014,5,size,2 units,55888
+2014,5,size,3–5 units,7352
+2014,5,size,6–12 units,3705
+2014,5,size,13–99 units,10500
+2014,5,size,100+ units,11180
+2014,5,total,All,178463
+2014,5,type,"Owner, single-family",78339
+2014,5,type,"Owner, multifamily",27415
+2014,5,type,"Vacant, for sale",1167
+2014,5,type,Market-rate rental,38776
+2014,5,type,Rent stabilized,10756
+2014,5,type,Other regulated,3952
+2014,5,type,"Vacant, for rent",3368
+2014,5,type,"NYCHA, occupied",4353
+2014,5,type,"Vacant, off the market",10338
+2017,0,era,Before 1901,138635
+2017,0,era,1901–1919,435708
+2017,0,era,1920–1929,722351
+2017,0,era,1930–1946,695392
+2017,0,era,1947–1959,448395
+2017,0,era,1960–1979,573805
+2017,0,era,1980–1999,194810
+2017,0,era,2000 or later,260143
+2017,0,size,1 unit,398864
+2017,0,size,2 units,547741
+2017,0,size,3–5 units,389536
+2017,0,size,6–12 units,274469
+2017,0,size,13–99 units,1151619
+2017,0,size,100+ units,707012
+2017,0,total,All,3469240
+2017,0,type,"Owner, single-family",326020
+2017,0,type,"Owner, multifamily",624384
+2017,0,type,"Vacant, for sale",30732
+2017,0,type,Market-rate rental,879994
+2017,0,type,Rent stabilized,946514
+2017,0,type,Rent controlled,21751
+2017,0,type,Other regulated,126562
+2017,0,type,"Vacant, for rent",79131
+2017,0,type,"NYCHA, occupied",184729
+2017,0,type,"NYCHA, vacant",1445
+2017,0,type,"Vacant, off the market",247977
+2017,1,era,Before 1901,2545
+2017,1,era,1901–1919,54463
+2017,1,era,1920–1929,146851
+2017,1,era,1930–1946,101627
+2017,1,era,1947–1959,55185
+2017,1,era,1960–1979,101001
+2017,1,era,1980–1999,19924
+2017,1,era,2000 or later,45414
+2017,1,size,1 unit,32386
+2017,1,size,2 units,60020
+2017,1,size,3–5 units,50442
+2017,1,size,6–12 units,16231
+2017,1,size,13–99 units,270209
+2017,1,size,100+ units,97722
+2017,1,total,All,527010
+2017,1,type,"Owner, single-family",23628
+2017,1,type,"Owner, multifamily",58621
+2017,1,type,"Vacant, for sale",2389
+2017,1,type,Market-rate rental,83156
+2017,1,type,Rent stabilized,229429
+2017,1,type,Rent controlled,1469
+2017,1,type,Other regulated,42564
+2017,1,type,"Vacant, for rent",10653
+2017,1,type,"NYCHA, occupied",47097
+2017,1,type,"NYCHA, vacant",502
+2017,1,type,"Vacant, off the market",27501
+2017,2,era,Before 1901,59094
+2017,2,era,1901–1919,168943
+2017,2,era,1920–1929,222729
+2017,2,era,1930–1946,252996
+2017,2,era,1947–1959,108846
+2017,2,era,1960–1979,120031
+2017,2,era,1980–1999,27462
+2017,2,era,2000 or later,73618
+2017,2,size,1 unit,92986
+2017,2,size,2 units,219026
+2017,2,size,3–5 units,200594
+2017,2,size,6–12 units,111497
+2017,2,size,13–99 units,293605
+2017,2,size,100+ units,116010
+2017,2,total,All,1033718
+2017,2,type,"Owner, single-family",73689
+2017,2,type,"Owner, multifamily",191214
+2017,2,type,"Vacant, for sale",7958
+2017,2,type,Market-rate rental,293601
+2017,2,type,Rent stabilized,281556
+2017,2,type,Rent controlled,4801
+2017,2,type,Other regulated,33112
+2017,2,type,"Vacant, for rent",22041
+2017,2,type,"NYCHA, occupied",61386
+2017,2,type,"NYCHA, vacant",496
+2017,2,type,"Vacant, off the market",63865
+2017,3,era,Before 1901,70378
+2017,3,era,1901–1919,162078
+2017,3,era,1920–1929,169493
+2017,3,era,1930–1946,91218
+2017,3,era,1947–1959,84616
+2017,3,era,1960–1979,156953
+2017,3,era,1980–1999,78825
+2017,3,era,2000 or later,64616
+2017,3,size,1 unit,3561
+2017,3,size,2 units,5754
+2017,3,size,3–5 units,24322
+2017,3,size,6–12 units,75493
+2017,3,size,13–99 units,385852
+2017,3,size,100+ units,383193
+2017,3,total,All,878176
+2017,3,type,"Owner, single-family",1903
+2017,3,type,"Owner, multifamily",168915
+2017,3,type,"Vacant, for sale",11612
+2017,3,type,Market-rate rental,229852
+2017,3,type,Rent stabilized,244776
+2017,3,type,Rent controlled,11777
+2017,3,type,Other regulated,30209
+2017,3,type,"Vacant, for rent",28336
+2017,3,type,"NYCHA, occupied",54565
+2017,3,type,"Vacant, off the market",96232
+2017,4,era,Before 1901,1900
+2017,4,era,1901–1919,40194
+2017,4,era,1920–1929,172273
+2017,4,era,1930–1946,233171
+2017,4,era,1947–1959,177534
+2017,4,era,1960–1979,143664
+2017,4,era,1980–1999,25908
+2017,4,era,2000 or later,56717
+2017,4,size,1 unit,184086
+2017,4,size,2 units,207348
+2017,4,size,3–5 units,108983
+2017,4,size,6–12 units,63408
+2017,4,size,13–99 units,184137
+2017,4,size,100+ units,103400
+2017,4,total,All,851361
+2017,4,type,"Owner, single-family",155059
+2017,4,type,"Owner, multifamily",178058
+2017,4,type,"Vacant, for sale",6717
+2017,4,type,Market-rate rental,230748
+2017,4,type,Rent stabilized,180453
+2017,4,type,Rent controlled,3705
+2017,4,type,Other regulated,16816
+2017,4,type,"Vacant, for rent",16156
+2017,4,type,"NYCHA, occupied",16804
+2017,4,type,"Vacant, off the market",46846
+2017,5,era,Before 1901,4718
+2017,5,era,1901–1919,10030
+2017,5,era,1920–1929,11004
+2017,5,era,1930–1946,16380
+2017,5,era,1947–1959,22215
+2017,5,era,1960–1979,52156
+2017,5,era,1980–1999,42691
+2017,5,era,2000 or later,19779
+2017,5,size,1 unit,85845
+2017,5,size,2 units,55592
+2017,5,size,3–5 units,5195
+2017,5,size,6–12 units,7839
+2017,5,size,13–99 units,17816
+2017,5,size,100+ units,6688
+2017,5,total,All,178974
+2017,5,type,"Owner, single-family",71741
+2017,5,type,"Owner, multifamily",27577
+2017,5,type,"Vacant, for sale",2057
+2017,5,type,Market-rate rental,42638
+2017,5,type,Rent stabilized,10300
+2017,5,type,Other regulated,3861
+2017,5,type,"Vacant, for rent",1944
+2017,5,type,"NYCHA, occupied",4877
+2017,5,type,"NYCHA, vacant",447
+2017,5,type,"Vacant, off the market",13533
+2021,0,era,Before 1901,138418
+2021,0,era,1901–1919,456177
+2021,0,era,1920–1929,795474
+2021,0,era,1930–1946,651679
+2021,0,era,1947–1959,456886
+2021,0,era,1960–1979,586696
+2021,0,era,1980–1999,213436
+2021,0,era,2000 or later,345300
+2021,0,size,1 unit,482861
+2021,0,size,2 units,475979
+2021,0,size,3–5 units,417030
+2021,0,size,6–12 units,283659
+2021,0,size,13–99 units,1212543
+2021,0,size,100+ units,771993
+2021,0,total,All,3644065
+2021,0,type,"Owner, single-family",372178
+2021,0,type,"Owner, multifamily",561572
+2021,0,type,"Vacant, for sale",30412
+2021,0,type,Market-rate rental,968871
+2021,0,type,Rent stabilized,960004
+2021,0,type,Rent controlled,16398
+2021,0,type,Other regulated,105474
+2021,0,type,"Vacant, for rent",101365
+2021,0,type,"NYCHA, occupied",172608
+2021,0,type,"NYCHA, vacant",1823
+2021,0,type,"Vacant, off the market",353359
+2021,1,era,Before 1901,6574
+2021,1,era,1901–1919,65676
+2021,1,era,1920–1929,163342
+2021,1,era,1930–1946,73742
+2021,1,era,1947–1959,70021
+2021,1,era,1960–1979,100694
+2021,1,era,1980–1999,25479
+2021,1,era,2000 or later,45742
+2021,1,size,1 unit,43139
+2021,1,size,2 units,47832
+2021,1,size,3–5 units,60666
+2021,1,size,6–12 units,25170
+2021,1,size,13–99 units,268489
+2021,1,size,100+ units,105974
+2021,1,total,All,551270
+2021,1,type,"Owner, single-family",29383
+2021,1,type,"Owner, multifamily",59876
+2021,1,type,"Vacant, for sale",2923
+2021,1,type,Market-rate rental,111269
+2021,1,type,Rent stabilized,238522
+2021,1,type,Rent controlled,1338
+2021,1,type,Other regulated,33375
+2021,1,type,"Vacant, for rent",3045
+2021,1,type,"NYCHA, occupied",43809
+2021,1,type,"NYCHA, vacant",152
+2021,1,type,"Vacant, off the market",27578
+2021,2,era,Before 1901,58506
+2021,2,era,1901–1919,158140
+2021,2,era,1920–1929,247343
+2021,2,era,1930–1946,269737
+2021,2,era,1947–1959,100623
+2021,2,era,1960–1979,120469
+2021,2,era,1980–1999,28847
+2021,2,era,2000 or later,106358
+2021,2,size,1 unit,127901
+2021,2,size,2 units,172882
+2021,2,size,3–5 units,201908
+2021,2,size,6–12 units,122506
+2021,2,size,13–99 units,343303
+2021,2,size,100+ units,121522
+2021,2,total,All,1090022
+2021,2,type,"Owner, single-family",100149
+2021,2,type,"Owner, multifamily",169086
+2021,2,type,"Vacant, for sale",4670
+2021,2,type,Market-rate rental,327594
+2021,2,type,Rent stabilized,311644
+2021,2,type,Rent controlled,6361
+2021,2,type,Other regulated,27885
+2021,2,type,"Vacant, for rent",19936
+2021,2,type,"NYCHA, occupied",56541
+2021,2,type,"NYCHA, vacant",330
+2021,2,type,"Vacant, off the market",65827
+2021,3,era,Before 1901,66989
+2021,3,era,1901–1919,168792
+2021,3,era,1920–1929,188456
+2021,3,era,1930–1946,81942
+2021,3,era,1947–1959,90600
+2021,3,era,1960–1979,150632
+2021,3,era,1980–1999,71256
+2021,3,era,2000 or later,99790
+2021,3,size,1 unit,5591
+2021,3,size,2 units,4290
+2021,3,size,3–5 units,17508
+2021,3,size,6–12 units,75596
+2021,3,size,13–99 units,396535
+2021,3,size,100+ units,418939
+2021,3,total,All,918457
+2021,3,type,"Owner, single-family",2127
+2021,3,type,"Owner, multifamily",142196
+2021,3,type,"Vacant, for sale",15793
+2021,3,type,Market-rate rental,208971
+2021,3,type,Rent stabilized,227835
+2021,3,type,Rent controlled,6092
+2021,3,type,Other regulated,30337
+2021,3,type,"Vacant, for rent",56133
+2021,3,type,"NYCHA, occupied",51196
+2021,3,type,"NYCHA, vacant",574
+2021,3,type,"Vacant, off the market",177204
+2021,4,era,Before 1901,3347
+2021,4,era,1901–1919,48611
+2021,4,era,1920–1929,179877
+2021,4,era,1930–1946,214875
+2021,4,era,1947–1959,180974
+2021,4,era,1960–1979,158308
+2021,4,era,1980–1999,40281
+2021,4,era,2000 or later,74093
+2021,4,size,1 unit,203944
+2021,4,size,2 units,199804
+2021,4,size,3–5 units,127638
+2021,4,size,6–12 units,55491
+2021,4,size,13–99 units,195535
+2021,4,size,100+ units,117953
+2021,4,total,All,900366
+2021,4,type,"Owner, single-family",157009
+2021,4,type,"Owner, multifamily",169697
+2021,4,type,"Vacant, for sale",5772
+2021,4,type,Market-rate rental,271496
+2021,4,type,Rent stabilized,172355
+2021,4,type,Rent controlled,2608
+2021,4,type,Other regulated,12855
+2021,4,type,"Vacant, for rent",21147
+2021,4,type,"NYCHA, occupied",16761
+2021,4,type,"NYCHA, vacant",767
+2021,4,type,"Vacant, off the market",69898
+2021,5,era,Before 1901,3001
+2021,5,era,1901–1919,14959
+2021,5,era,1920–1929,16456
+2021,5,era,1930–1946,11384
+2021,5,era,1947–1959,14668
+2021,5,era,1960–1979,56594
+2021,5,era,1980–1999,47572
+2021,5,era,2000 or later,19316
+2021,5,size,1 unit,102287
+2021,5,size,2 units,51171
+2021,5,size,3–5 units,9310
+2021,5,size,6–12 units,4896
+2021,5,size,13–99 units,8681
+2021,5,size,100+ units,7606
+2021,5,total,All,183950
+2021,5,type,"Owner, single-family",83509
+2021,5,type,"Owner, multifamily",20716
+2021,5,type,"Vacant, for sale",1255
+2021,5,type,Market-rate rental,49541
+2021,5,type,Rent stabilized,9648
+2021,5,type,Other regulated,1022
+2021,5,type,"Vacant, for rent",1105
+2021,5,type,"NYCHA, occupied",4301
+2021,5,type,"Vacant, off the market",12852
+2023,0,era,Before 1901,147700
+2023,0,era,1901–1919,446463
+2023,0,era,1920–1929,767039
+2023,0,era,1930–1946,655933
+2023,0,era,1947–1959,430417
+2023,0,era,1960–1979,602010
+2023,0,era,1980–1999,237748
+2023,0,era,2000 or later,417941
+2023,0,size,1 unit,503751
+2023,0,size,2 units,503677
+2023,0,size,3–5 units,384646
+2023,0,size,6–12 units,274202
+2023,0,size,13–99 units,1209790
+2023,0,size,100+ units,829185
+2023,0,total,All,3705251
+2023,0,type,"Owner, single-family",387542
+2023,0,type,"Owner, multifamily",641478
+2023,0,type,"Vacant, for sale",9378
+2023,0,type,Market-rate rental,1118509
+2023,0,type,Rent stabilized,960719
+2023,0,type,Rent controlled,24018
+2023,0,type,Other regulated,132473
+2023,0,type,"Vacant, for rent",30756
+2023,0,type,"NYCHA, occupied",167712
+2023,0,type,"NYCHA, vacant",2458
+2023,0,type,"Vacant, off the market",230208
+2023,1,era,Before 1901,4072
+2023,1,era,1901–1919,65291
+2023,1,era,1920–1929,167386
+2023,1,era,1930–1946,77216
+2023,1,era,1947–1959,66024
+2023,1,era,1960–1979,90309
+2023,1,era,1980–1999,28998
+2023,1,era,2000 or later,63052
+2023,1,size,1 unit,38000
+2023,1,size,2 units,47483
+2023,1,size,3–5 units,52443
+2023,1,size,6–12 units,22452
+2023,1,size,13–99 units,279674
+2023,1,size,100+ units,122297
+2023,1,total,All,562348
+2023,1,type,"Owner, single-family",25933
+2023,1,type,"Owner, multifamily",42305
+2023,1,type,"Vacant, for sale",736
+2023,1,type,Market-rate rental,123155
+2023,1,type,Rent stabilized,252834
+2023,1,type,Rent controlled,3700
+2023,1,type,Other regulated,38768
+2023,1,type,"Vacant, for rent",3248
+2023,1,type,"NYCHA, occupied",43172
+2023,1,type,"NYCHA, vacant",369
+2023,1,type,"Vacant, off the market",28128
+2023,2,era,Before 1901,60015
+2023,2,era,1901–1919,168705
+2023,2,era,1920–1929,226157
+2023,2,era,1930–1946,258016
+2023,2,era,1947–1959,84416
+2023,2,era,1960–1979,133978
+2023,2,era,1980–1999,37365
+2023,2,era,2000 or later,142644
+2023,2,size,1 unit,117761
+2023,2,size,2 units,209916
+2023,2,size,3–5 units,190266
+2023,2,size,6–12 units,125360
+2023,2,size,13–99 units,324318
+2023,2,size,100+ units,143674
+2023,2,total,All,1111295
+2023,2,type,"Owner, single-family",89473
+2023,2,type,"Owner, multifamily",210129
+2023,2,type,"Vacant, for sale",587
+2023,2,type,Market-rate rental,361912
+2023,2,type,Rent stabilized,285643
+2023,2,type,Rent controlled,8398
+2023,2,type,Other regulated,33410
+2023,2,type,"Vacant, for rent",8032
+2023,2,type,"NYCHA, occupied",53509
+2023,2,type,"NYCHA, vacant",1302
+2023,2,type,"Vacant, off the market",58900
+2023,3,era,Before 1901,78987
+2023,3,era,1901–1919,146777
+2023,3,era,1920–1929,184951
+2023,3,era,1930–1946,86204
+2023,3,era,1947–1959,80625
+2023,3,era,1960–1979,155399
+2023,3,era,1980–1999,87472
+2023,3,era,2000 or later,106558
+2023,3,size,1 unit,6323
+2023,3,size,2 units,6664
+2023,3,size,3–5 units,20064
+2023,3,size,6–12 units,72722
+2023,3,size,13–99 units,394594
+2023,3,size,100+ units,426607
+2023,3,total,All,926973
+2023,3,type,"Owner, single-family",3007
+2023,3,type,"Owner, multifamily",188889
+2023,3,type,"Vacant, for sale",4324
+2023,3,type,Market-rate rental,303731
+2023,3,type,Rent stabilized,236134
+2023,3,type,Rent controlled,7594
+2023,3,type,Other regulated,32408
+2023,3,type,"Vacant, for rent",14162
+2023,3,type,"NYCHA, occupied",50905
+2023,3,type,"NYCHA, vacant",464
+2023,3,type,"Vacant, off the market",85355
+2023,4,era,Before 1901,2533
+2023,4,era,1901–1919,52904
+2023,4,era,1920–1929,175345
+2023,4,era,1930–1946,223011
+2023,4,era,1947–1959,184706
+2023,4,era,1960–1979,159870
+2023,4,era,1980–1999,38784
+2023,4,era,2000 or later,82649
+2023,4,size,1 unit,231409
+2023,4,size,2 units,196466
+2023,4,size,3–5 units,114004
+2023,4,size,6–12 units,49530
+2023,4,size,13–99 units,201084
+2023,4,size,100+ units,127309
+2023,4,total,All,919803
+2023,4,type,"Owner, single-family",181063
+2023,4,type,"Owner, multifamily",181280
+2023,4,type,"Vacant, for sale",3493
+2023,4,type,Market-rate rental,279450
+2023,4,type,Rent stabilized,176632
+2023,4,type,Rent controlled,4326
+2023,4,type,Other regulated,24841
+2023,4,type,"Vacant, for rent",4126
+2023,4,type,"NYCHA, occupied",16113
+2023,4,type,"NYCHA, vacant",158
+2023,4,type,"Vacant, off the market",48321
+2023,5,era,Before 1901,2092
+2023,5,era,1901–1919,12786
+2023,5,era,1920–1929,13200
+2023,5,era,1930–1946,11485
+2023,5,era,1947–1959,14647
+2023,5,era,1960–1979,62454
+2023,5,era,1980–1999,45130
+2023,5,era,2000 or later,23038
+2023,5,size,1 unit,110258
+2023,5,size,2 units,43149
+2023,5,size,3–5 units,7870
+2023,5,size,6–12 units,4138
+2023,5,size,13–99 units,10120
+2023,5,size,100+ units,9298
+2023,5,total,All,184832
+2023,5,type,"Owner, single-family",88066
+2023,5,type,"Owner, multifamily",18874
+2023,5,type,"Vacant, for sale",238
+2023,5,type,Market-rate rental,50262
+2023,5,type,Rent stabilized,9476
+2023,5,type,Other regulated,3047
+2023,5,type,"Vacant, for rent",1188
+2023,5,type,"NYCHA, occupied",4013
+2023,5,type,"NYCHA, vacant",165
+2023,5,type,"Vacant, off the market",9504

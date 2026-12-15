@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Raw public use files are downloaded on demand; do not commit them
+*.dat
+*.txt
+!requirements.txt
+raw/
+.DS_Store
