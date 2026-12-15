@@ -1,7 +1,7 @@
 """Turn the built chart (site/index.html) into the page for buildupstreamsolutions.com/nyc-housing-stock/.
 Usage: python3 -I build_site_page.py <site/index.html> <out/index.html>"""
 import re, sys
-s = open(sys.argv[1]).read()
+s = open(sys.argv[1], encoding='utf-8').read()
 URL = 'https://buildupstreamsolutions.com/nyc-housing-stock/'
 # Social preview image: the 1200x627 rectangle, served from the site root's images/ folder (absolute https URL for LinkedIn)
 IMG = 'https://buildupstreamsolutions.com/images/nyc-housing-stock-share.png'
@@ -36,4 +36,4 @@ meta = f'''<meta name="description" content="{DESC}">
 <link rel="preconnect" href="https://fonts.googleapis.com">'''
 sub('<link rel="preconnect" href="https://fonts.googleapis.com">', meta)
 # The "Suggest an improvement" box is part of template.html, so every version of the page has it.
-open(sys.argv[2], 'w').write(s)
+open(sys.argv[2], 'w', encoding='utf-8', newline='\n').write(s)
