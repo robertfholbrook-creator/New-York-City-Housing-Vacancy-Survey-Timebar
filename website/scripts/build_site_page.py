@@ -27,25 +27,5 @@ meta = f'''<meta name="description" content="{DESC}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">'''
 sub('<link rel="preconnect" href="https://fonts.googleapis.com">', meta)
-css = ('.suggest{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:24px;'
-       'border:1px solid var(--rule);background:var(--raised)}.suggest h2{margin:0;font-size:20px;line-height:28px;font-weight:500}'
-       '.suggest p{margin:8px 0 0;max-width:62ch;color:var(--ink2)}.suggest .link-btn{font-size:12px;line-height:16px;font-weight:600;'
-       'letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border:1px solid var(--ctl);padding:11px 18px;text-decoration:none;'
-       'white-space:nowrap}.suggest .link-btn:hover{border-color:var(--ink)}\n</style>')
-sub('</style>', css)
-mail = 'mailto:rob@buildupstreamsolutions.com?subject=NYC%20housing%20stock%20chart%20suggestion'
-box = f'''<section class="band">
-<div class="wrap">
-<section class="suggest" aria-labelledby="suggest-title">
-  <div>
-    <h2 id="suggest-title">Suggest an improvement</h2>
-    <p>Spotted something wrong, or have an idea that would make this chart more useful? Send it to Build Upstream Solutions at <a href="{mail}">rob@buildupstreamsolutions.com</a>.</p>
-  </div>
-  <a class="link-btn" href="{mail}">Email a suggestion &rarr;</a>
-</section>
-</div>
-</section>
-
-<div id="tip"'''
-sub('<div id="tip"', box)
+# The "Suggest an improvement" box is part of template.html, so every version of the page has it.
 open(sys.argv[2], 'w').write(s)
